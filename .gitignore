@@ -1,0 +1,8 @@
+node_modules/
+lib/
+*.tsbuildinfo
+coverage/
+pnpm-debug.log
+.DS_Store
+.research/
+*.log
