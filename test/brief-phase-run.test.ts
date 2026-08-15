@@ -40,6 +40,7 @@ async function initWithProject() {
       "positioning",
       "code_artifacts",
       "rqg",
+      "compose",
       "diagnoses",
       "checkpoint_briefs",
     ]) {

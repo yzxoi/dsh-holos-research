@@ -52,6 +52,7 @@ const STANDARD_DIRS = [
   "positioning",
   "code_artifacts",
   "rqg",
+  "compose",
   "diagnoses",
   "checkpoint_briefs",
 ];

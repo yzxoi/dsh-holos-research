@@ -19,6 +19,8 @@ function collect(dir: string, prefix = ""): Record<string, string> {
   const result: Record<string, string> = {};
   if (!statSync(dir, { throwIfNoEntry: false })) return result;
   for (const entry of readdirSync(dir).sort()) {
+    // Skip Python bytecode caches and other non-source artifacts.
+    if (entry === "__pycache__" || entry.endsWith(".pyc")) continue;
     const full = path.join(dir, entry);
     const rel = prefix ? `${prefix}/${entry}` : entry;
     if (statSync(full).isDirectory()) {

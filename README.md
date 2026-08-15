@@ -2,12 +2,12 @@
 
 Structured research management as a dsh (Cordis) plugin: project state machine, entity lifecycles, adversarial review, audit trail — **files as the single source of truth**, no UI panel, no compute submission.
 
-This is the dsh port of the Synergy plugin [holos-research](https://github.com/yzxoi/holos-research) (v1.1.0). It ships:
+This is the dsh port of the Synergy plugin [holos-research](https://github.com/yzxoi/holos-research) (v1.1.1). It ships:
 
 - **14 model-facing tools** (`research_init`, `research_state`, `research_idea`, `research_plan`, `research_experiment`, `research_claim`, `research_exhibit`, `research_paper`, `research_submission`, `research_wiki`, `research_timeline`, `research_monitor`, `research_journal`, `research_checkpoint_brief`)
 - **17 skills** served through `ctx.skills` (provider `holos-package`), consumable by `dsh-tool-skill`
 - **4 agent prompt assets** (critic / methodologist / auditor / editor) plus an example agent preset with persona-ized `dsh-tool-subagent` instances
-- **5 utility scripts + 5 matplotlib themes** materialized into `.research/scripts/` by `research_init`
+- **10 utility scripts + 5 matplotlib themes** materialized into `.research/scripts/` by `research_init` (including the compose pre-writing gates: `contribution_check.py`, `results_validation_check.py`, `latex_guard.py`, `numeric_consistency_check.py`, `compose_progress_check.py`)
 - Node-only runtime (ESM, `node:fs`); no Bun, no UI panel, no `compute_submit`
 
 ## Install

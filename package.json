@@ -1,6 +1,6 @@
 {
   "name": "@yzxoi/dsh-holos-research",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Structured research management for the DeepSeek Harness (dsh): project state machine, entity lifecycles, adversarial review, audit trail — files as the single source of truth, no UI panel, no compute submission.",
   "type": "module",
   "author": "yzxoi <y@yzxoi.top> (https://github.com/yzxoi)",
